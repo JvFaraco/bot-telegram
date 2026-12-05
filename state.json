@@ -1,8 +1,8 @@
 {
   "products": {
     "https://www.amazon.com.br/dp/B0DJWQKLS7": {
-      "last_seen_price": 3419.05,
-      "last_alerted_price": 3184.29
+      "last_seen_price": 3059.0,
+      "last_alerted_price": 3059.0
     },
     "https://www.kabum.com.br/produto/649861/notebook-asus-vivobook-go-15-e1504fa-amd-ryzen-5-7520u-16gb-ram-512gb-ssd-linux-keepos-tela-15-6-led-fhd-black-nj1288": {
       "last_seen_price": 3185.0,
@@ -10,9 +10,6 @@
     }
   },
   "deals_alerted": [
-    "https://www.promobit.com.br/oferta/cooler-para-processador-pichau-sage-c2-argb-92mm-pg-sgargb-01-3031087/",
-    "https://www.promobit.com.br/oferta/gabinete-gamer-aquario-aigo-luna-a275-c3-fans-3030146/",
-    "https://www.promobit.com.br/oferta/notebook-asus-tuf-a16-rtx4050-ryzen7-16gb-512gb-3031256/",
     "https://www.promobit.com.br/oferta/ventoinha-rise-mode-hex-turbine-pwm-120mm-argb-3032023/",
     "https://www.promobit.com.br/oferta/gabinete-gamer-aquario-aigo-apollo-a275-mini-tower-lateral-de-vidro-preto-3031730/",
     "https://www.promobit.com.br/oferta/kit-5-ventoinhas-acegeek-rw12-5x1-rainbow-5x120mm-3031831/",
@@ -509,6 +506,9 @@
     "https://www.promobit.com.br/oferta/notebook-asus-tuf-gamer-f16-rl195-nvidia-rtx-3050-intel-core-5-16gb-ram-512gb-ssd-linux-16-lcd-led-fhd-144hz-3294194/",
     "https://www.promobit.com.br/oferta/water-cooler-geometric-future-igloo-neon-36-rgb-preto-3293726/",
     "https://www.promobit.com.br/oferta/fonte-be-quiet-system-power-11-m-850w-80-plus-gold-atx-31-full-modular-pfc-ativo-preto-3295850/",
-    "https://www.promobit.com.br/oferta/fonte-atx-gamemax-600w-gs600-com-cabo-pfc-ativo-80-plus-white-preto-3296613/"
+    "https://www.promobit.com.br/oferta/fonte-atx-gamemax-600w-gs600-com-cabo-pfc-ativo-80-plus-white-preto-3296613/",
+    "https://www.promobit.com.br/oferta/kit-fan-gamer-ninja-shimo-3x120mm-argb-branco-3297339/",
+    "https://www.promobit.com.br/oferta/water-cooler-rise-mode-black-argb-240mm-intel-amd-preto-3296884/",
+    "https://www.promobit.com.br/oferta/water-cooler-xilence-by-be-quiet-xc997-lq360g-360mm-argb-pwm-3296861/"
   ]
 }

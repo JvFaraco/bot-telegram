@@ -5,15 +5,11 @@
       "last_alerted_price": 3059.0
     },
     "https://www.kabum.com.br/produto/649861/notebook-asus-vivobook-go-15-e1504fa-amd-ryzen-5-7520u-16gb-ram-512gb-ssd-linux-keepos-tela-15-6-led-fhd-black-nj1288": {
-      "last_seen_price": 3329.1,
+      "last_seen_price": 3185.0,
       "last_alerted_price": 3185.0
     }
   },
   "deals_alerted": [
-    "https://www.promobit.com.br/oferta/suporte-de-mesa-articulado-para-monitor-de-17-a-32-north-bayou-com-pistao-a-gas-vesa-preto-a5-nb-3032968/",
-    "https://www.promobit.com.br/oferta/suporte-de-parede-articulado-para-monitor-de-17-a-32-ergofirst-ajuste-com-pistao-a-gas-branco-g16-111-w-3032841/",
-    "https://www.promobit.com.br/oferta/gabinete-gamer-liketec-cygnus-dark-atx-mid-tower-vidro-temperado-3034462/",
-    "https://www.promobit.com.br/oferta/water-cooler-mach1-logic-rgb-120mm-amdintel-3034428/",
     "https://www.promobit.com.br/oferta/water-cooler-montech-lightflow-argb-360mm-3034407/",
     "https://www.promobit.com.br/oferta/gabinete-gamer-hyrax-hgb750-mini-tower-m-atx-frontal-curvo-e-lateral-em-vidro-temperado-3034372/",
     "https://www.promobit.com.br/oferta/water-cooler-gigabyte-aorus-360-rgb-360mm-amdintel-preto-gp-aorus-waterforce-ii-360-3034339/",
@@ -509,6 +505,10 @@
     "https://www.promobit.com.br/oferta/water-cooler-xilence-by-be-quiet-xc997-lq360g-360mm-argb-pwm-3296861/",
     "https://www.promobit.com.br/oferta/fonte-atx-650w-airflow-80-plus-bronze-com-cabo-de-forca-gstorm-3297916/",
     "https://www.promobit.com.br/oferta/microfone-gamer-rise-mode-elite-01-rgb-p3-e-usb-c-preto-3298094/",
-    "https://www.promobit.com.br/oferta/notebook-gamer-lenovo-loq-i5-13450hx-rtx-3050-156-polegadas-fhd-144hz-ips-8512gb-3299182/"
+    "https://www.promobit.com.br/oferta/notebook-gamer-lenovo-loq-i5-13450hx-rtx-3050-156-polegadas-fhd-144hz-ips-8512gb-3299182/",
+    "https://www.promobit.com.br/oferta/notebook-asus-tuf-gamer-f16-i5-16gb-512gb-linux-fx607vjb-rl195-3301243/",
+    "https://www.promobit.com.br/oferta/notebook-gamer-lenovo-loq-irx9-i5-rtx-3050-512gb-linux-ubook-3299607/",
+    "https://www.promobit.com.br/oferta/notebook-gamer-lenovo-loq-irx9-i5-rtx-3050-512gb-linux-ubook-3299574/",
+    "https://www.promobit.com.br/oferta/hub-usb-30-7-portas-panpeo-12-m-3299471/"
   ]
 }

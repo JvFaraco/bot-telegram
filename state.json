@@ -5,18 +5,11 @@
       "last_alerted_price": 3059.0
     },
     "https://www.kabum.com.br/produto/649861/notebook-asus-vivobook-go-15-e1504fa-amd-ryzen-5-7520u-16gb-ram-512gb-ssd-linux-keepos-tela-15-6-led-fhd-black-nj1288": {
-      "last_seen_price": 3185.0,
-      "last_alerted_price": 3185.0
+      "last_seen_price": 2974.15,
+      "last_alerted_price": 2974.15
     }
   },
   "deals_alerted": [
-    "https://www.promobit.com.br/oferta/gabinete-gamer-tgt-gladiator-rainbow-mid-tower-lateral-de-vidro-com-2-fans-preto-tgt-gld-bk-3041451/",
-    "https://www.promobit.com.br/oferta/gabinete-gamer-mancer-ward-v3-lateral-de-vidro-com-3-fans-3041425/",
-    "https://www.promobit.com.br/oferta/microfone-gamer-de-mesa-rise-mode-noisy-cube-01-rgb-usb-branco-rm-mnc-01-w-3041394/",
-    "https://www.promobit.com.br/oferta/kit-gamer-razer-game-on-mouse-deathadder-essential-6400-dpi-headset-kraken-x-lite-mouse-bungee-v3-chroma-preto-rz8-3041393/",
-    "https://www.promobit.com.br/oferta/kit-ventoinhas-acegeek-rw12-3x1-rainbow-3x120mm-preto-ag-rw12-3x1-bk-3041810/",
-    "https://www.promobit.com.br/oferta/gabinete-gamer-mancer-ward-v3-lateral-de-vidro-com-3-fans-3042800/",
-    "https://www.promobit.com.br/oferta/gabinete-gamer-mancer-hemlok-mid-tower-lateral-de-vidro-preto-mcr-hemlok-bk-3042557/",
     "https://www.promobit.com.br/oferta/kit-ventoinha-pichau-ventus-nx-argb-5x120mm-branco-pch-vtnx5-wh01-3042558/",
     "https://www.promobit.com.br/oferta/suporte-articulado-para-monitor-nbjohson-gs-mrz05-13-pol-a-32-pol-branco-nb-gs-mrz05-wh-3043677/",
     "https://www.promobit.com.br/oferta/gabinete-gamer-aquario-aigo-apollo-a275-mini-tower-lateral-de-vidro-preto-ac-a275-b-hq1-3043590/",
@@ -509,6 +502,13 @@
     "https://www.promobit.com.br/oferta/suporte-articulado-para-2-monitores-13-a-32-pistao-a-gas-zinnia-nimbo-210-branco-zno-z-3308184/",
     "https://www.promobit.com.br/oferta/gabinete-mid-tower-pichau-apus-white-c-3-fans-3309225/",
     "https://www.promobit.com.br/oferta/gabinete-gamer-pichau-apus-white-mid-tower-lateral-de-vidro-temperado-com-3-fans-branco-3309189/",
-    "https://www.promobit.com.br/oferta/air-cooler-machenike-cwf4rb-120mm-para-processador-intel-preto-3312639/"
+    "https://www.promobit.com.br/oferta/air-cooler-machenike-cwf4rb-120mm-para-processador-intel-preto-3312639/",
+    "https://www.promobit.com.br/oferta/notebook-asus-tuf-gamer-f16-rl195-nvidia-rtx-3050-intel-core-5-16gb-ram-512gb-ssd-linux-16-lcd-led-fhd-144hz-3316432/",
+    "https://www.promobit.com.br/oferta/notebook-para-jogos-aero-x16-eg61h-rtx-ai-gigabyte-cinza-rtx-5070-8gb-gddr7-3315362/",
+    "https://www.promobit.com.br/oferta/fonte-mach1-750w-80-plus-bronze-3316279/",
+    "https://www.promobit.com.br/oferta/mesa-controladora-streaming-elgato-stream-deck-mk2-15-teclas-lcd-usb-10gba9901-3316175/",
+    "https://www.promobit.com.br/oferta/mousepad-gamer-rise-mode-rgb-900x400mm-preto-3316200/",
+    "https://www.promobit.com.br/oferta/microfone-gamer-fifine-a6v-ampligame-rgb-usb-condensador-com-suporte-tripe-pc-ps4-ps5-preto-3315882/",
+    "https://www.promobit.com.br/oferta/elgato-stream-deck-tela-lcd-8-teclas-4-dials-1-tela-touch-usb-preto-10gbd9901-3316108/"
   ]
 }

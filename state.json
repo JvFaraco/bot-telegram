@@ -1,7 +1,7 @@
 {
   "products": {
     "https://www.amazon.com.br/dp/B0DJWQKLS7": {
-      "last_seen_price": 3059.0,
+      "last_seen_price": 3599.0,
       "last_alerted_price": 3059.0
     },
     "https://www.kabum.com.br/produto/649861/notebook-asus-vivobook-go-15-e1504fa-amd-ryzen-5-7520u-16gb-ram-512gb-ssd-linux-keepos-tela-15-6-led-fhd-black-nj1288": {
@@ -10,8 +10,6 @@
     }
   },
   "deals_alerted": [
-    "https://www.promobit.com.br/oferta/alcool-isopropilico-limpeza-de-placas-e-circuitos-eletronicos-pci-995-pureza-3045043/",
-    "https://www.promobit.com.br/oferta/suporte-articulado-para-monitor-nbjohson-gs-mrz05-13-pol-a-32-pol-branco-nb-gs-mrz05-wh-3047354/",
     "https://www.promobit.com.br/oferta/gabinete-gamer-mancer-ward-v3-lateral-de-vidro-com-3-fans-3047351/",
     "https://www.promobit.com.br/oferta/suporte-monitor-articulado-zinnia-nimbo-110-soft-blue-3047357/",
     "https://www.promobit.com.br/oferta/suporte-articulado-para-dois-monitores-zinnia-nimbo-210-13-pol-a-32-pol-branco-3047353/",
@@ -509,6 +507,8 @@
     "https://www.promobit.com.br/oferta/fonte-atx-gamemax-600w-gs600-com-cabo-pfc-ativo-80-plus-white-preto-3322102/",
     "https://www.promobit.com.br/oferta/water-cooler-thermalright-core-matrix-vision-360-argb-360mm-branco-tr-cmv-360-wh-ar-3322080/",
     "https://www.promobit.com.br/oferta/water-cooler-cooler-master-elite-liquid-360-argb-360mm-branco-3323418/",
-    "https://www.promobit.com.br/oferta/fonte-cougar-atlas-650w-80-plus-bronze-atx-31-pfc-ativo-preto-31aa065001p01-3326880/"
+    "https://www.promobit.com.br/oferta/fonte-cougar-atlas-650w-80-plus-bronze-atx-31-pfc-ativo-preto-31aa065001p01-3326880/",
+    "https://www.promobit.com.br/oferta/filtro-de-linha-com-8-tomadas-2-usb-e-2-pd-cabo-de-2-metros-para-protecao-de-sobrecarga-2500w-3334662/",
+    "https://www.promobit.com.br/oferta/cooler-liquido-aio-geometric-future-rgb-3334143/"
   ]
 }
